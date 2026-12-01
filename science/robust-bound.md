@@ -52,7 +52,7 @@ For qubits the proof gives $c_2=1/150$. Write $M=q^2$, let $e_{ij}$ denote the o
 
 ### Pair errors bound single-site impurity
 
-For each pair choose an optimal $M$-outcome POVM $\lbrace D_m\rbrace $ and put $\delta^m_{ij}=1-\lambda_{\max}(\rho^m_{ij})$. The operators act in dimension $M$, so $\sum_m\mathrm{tr}D_m=M$. Also $\lambda_{\max}(D_m)\ge\mathrm{tr}(D_m\rho^m_{ij})$, hence
+For each pair choose an optimal $M$-outcome POVM $\lbrace D_m\rbrace$ and put $\delta^m_{ij}=1-\lambda_{\max}(\rho^m_{ij})$. The operators act in dimension $M$, so $\sum_m\mathrm{tr}D_m=M$. Also $\lambda_{\max}(D_m)\ge\mathrm{tr}(D_m\rho^m_{ij})$, hence
 
 $$
 \sum_m\bigl(\mathrm{tr}D_m-\lambda_{\max}(D_m)\bigr)\le Me_{ij}.
@@ -64,7 +64,7 @@ $$
 \bar\delta_{ij}\le\frac{e_{ij}}{1-Me_{ij}}\le\frac{e_{ij}}{1-ME}.
 $$
 
-Fix a message and three distinct sites $i,j,k$. Let $\phi_{ij},\phi_{ik}$ be top eigenvectors of the two corresponding marginals. On the three sites, consider $P=|\phi_{ij}\rangle\langle\phi_{ij}|\otimes I_k$ and $Q=|\phi_{ik}\rangle\langle\phi_{ik}|\otimes I_j$. Their sum has expectation $2-t$, with $t=\delta^m_{ij}+\delta^m_{ik}$. The norm bound $\Vert P+Q\Vert \le1+\Vert PQ\Vert $ gives $\Vert PQ\Vert \ge1-t$. Let $a,b$ be the largest squared Schmidt coefficients of $\phi_{ij},\phi_{ik}$ across site $i$. The overlap between the isometries $|z\rangle_k\mapsto|\phi_{ij}\rangle|z\rangle_k$ and $|w\rangle_j\mapsto|\phi_{ik}\rangle|w\rangle_j$ is a contraction of the two coefficient matrices over site $i$. Its norm is at most the product of their norms, $\sqrt{ab}$. Thus $a+b\ge 2(1-t)$ when $t\le1$.
+Fix a message and three distinct sites $i,j,k$. Let $\phi_{ij},\phi_{ik}$ be top eigenvectors of the two corresponding marginals. On the three sites, consider $P=|\phi_{ij}\rangle\langle\phi_{ij}|\otimes I_k$ and $Q=|\phi_{ik}\rangle\langle\phi_{ik}|\otimes I_j$. Their sum has expectation $2-t$, with $t=\delta^m_{ij}+\delta^m_{ik}$. The norm bound $\Vert P+Q\Vert \le1+\Vert PQ\Vert$ gives $\Vert PQ\Vert \ge1-t$. Let $a,b$ be the largest squared Schmidt coefficients of $\phi_{ij},\phi_{ik}$ across site $i$. The overlap between the isometries $|z\rangle_k\mapsto|\phi_{ij}\rangle|z\rangle_k$ and $|w\rangle_j\mapsto|\phi_{ik}\rangle|w\rangle_j$ is a contraction of the two coefficient matrices over site $i$. Its norm is at most the product of their norms, $\sqrt{ab}$. Thus $a+b\ge 2(1-t)$ when $t\le1$.
 
 Set $\eta_i^m=1-\lambda_{\max}(\rho_i^m)$. Tracing the top pair eigenvector over its other site gives $\eta_i^m\le\delta_{ij}^m+1-a$ and $\eta_i^m\le\delta_{ik}^m+1-b$. Averaging these two bounds yields $\eta_i^m\le3t/2$, which also holds for $t\gt1$ since $\eta_i^m\le1$. Averaging over $j,k$ and $m$, and summing over $i$, gives
 

@@ -21,7 +21,7 @@ Let $S$ be the set of surviving slots and $K=|S|$. Among $q^2$ equally likely me
 
 Take $q=2$, $n=4$, $d=3$ and two message bits $x,y$. Send $x,y,x\oplus y$ in the first three slots. Before slot 4, Alice learns only the outcome of slot 1. If slot 1 arrived, send $y$. If it erased, send $x$, which differs from both directions still awaiting acknowledgment.
 
-For survivor set $\lbrace 2,4\rbrace $, Bob receives $y,x$ and recovers both bits. For survivor set $\lbrace 1,4\rbrace $, the fourth send changes to $y$, again giving both bits. When only slot 4 survives, Bob receives $x$ and guesses the remaining uniform bit with probability $1/2$. Each of these results reaches the corresponding dimension ceiling.
+For survivor set $\lbrace 2,4\rbrace$, Bob receives $y,x$ and recovers both bits. For survivor set $\lbrace 1,4\rbrace$, the fourth send changes to $y$, again giving both bits. When only slot 4 survives, Bob receives $x$ and guesses the remaining uniform bit with probability $1/2$. Each of these results reaches the corresponding dimension ceiling.
 
 ## Steps supplied by the project
 
