@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 14
     env:
-      SCIENCE_REVISION: 3ab139acc6a81120f6f4488dca28bc08d5d6271f
+      SCIENCE_REVISION: 9821af7719a5228f10f8d1c482e4354fde270c42
     steps:
       - name: Check out the read-only verification branch
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262

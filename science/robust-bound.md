@@ -18,7 +18,17 @@ $$
 D(\bar\rho_{ij}\Vert I/q^2)+\mathbb E_m S(\rho^m_{ij})\le f .
 $$
 
-By quantum Pinsker, $\Vert \bar\rho_{ij}-I/q^2\Vert _1\le u$, and reductions give $\Vert \bar\rho_i-I/q\Vert _1\le u$. Weak monotonicity, $S(ij)+S(ik)\ge S(j)+S(k)$, bounds each average single-site entropy by $2f$. Consequently $\mathbb E_m I(i:j)_{\rho^m}\le4f$. Pinsker and Jensen then bound $\mathbb E_m\Vert \rho^m_{ij}-\rho^m_i\otimes\rho^m_j\Vert _1$ by $2u$.
+By quantum Pinsker, $\Vert \bar\rho_{ij}-I/q^2\Vert_1\le u$, and reductions give $\Vert \bar\rho_i-I/q\Vert_1\le u$. Weak monotonicity, $S(ij)+S(ik)\ge S(j)+S(k)$, bounds each average single-site entropy by $2f$. Consequently the mean mutual information satisfies
+
+$$
+\mathbb E_m I(i:j)_{\rho^m}\le4f.
+$$
+
+Pinsker and Jensen then give
+
+$$
+\mathbb E_m\Vert\rho^m_{ij}-\rho^m_i\otimes\rho^m_j\Vert_1\le2u.
+$$
 
 ## A dimension bound for centered features
 
@@ -28,7 +38,7 @@ $$
 \mathrm{tr}A_i\ge1-1/q-2u^2.
 $$
 
-For a traceless operator $H$ with Hilbert–Schmidt norm one, the variance of $\mathrm{tr}(\rho_i^m H)$ is at most $\mathbb E_m\mathrm{tr}(\rho_i^m H^2)\le1/q+u$. This gives $\Vert A_i\Vert _\infty\le1/q+u$. For $i\ne j$, the Frobenius norm of $X_i^\top X_j$ equals the Hilbert–Schmidt norm of the centered product average. Project both factors onto their traceless subspaces. Replacing the uncentered product average by $\bar\rho_{ij}$ costs at most $2u$ in norm, replacing $\bar\rho_{ij}$ by $I/q^2$ costs at most $u$, and the projected product of the marginal means contributes at most $u^2$. Thus $\Vert X_i^\top X_j\Vert _{\mathrm F}\le3u+u^2$.
+For a traceless operator $H$ with Hilbert–Schmidt norm one, the variance of $\mathrm{tr}(\rho_i^m H)$ is at most $\mathbb E_m\mathrm{tr}(\rho_i^m H^2)\le1/q+u$. This gives $\Vert A_i\Vert_\infty\le1/q+u$. For $i\ne j$, the Frobenius norm of $X_i^\top X_j$ equals the Hilbert–Schmidt norm of the centered product average. Project both factors onto their traceless subspaces. Replacing the uncentered product average by $\bar\rho_{ij}$ costs at most $2u$ in norm, replacing $\bar\rho_{ij}$ by $I/q^2$ costs at most $u$, and the projected product of the marginal means contributes at most $u^2$. Thus $\Vert X_i^\top X_j\Vert_{\mathrm F}\le3u+u^2$.
 
 For $x=\mathrm{tr}\sum_i A_i$, Cauchy–Schwarz on the centered subspace and the individual norm and cross bounds give
 
