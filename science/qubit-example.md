@@ -6,7 +6,7 @@ Take four equally likely messages $(x,y)$, $q=2$, $n=5$, and $d=4$. The sole fee
 
 On the event that slot 5 is erased, the first four sends are a four-use code without feedback. By Wilde's exact classical result (Theorem 7.2), its deficit from the four-slot dimension bound is at least $p^2(1-p)^2/2$. This converse allows arbitrary backward classical feedback in the delayed problem because no such feedback can change the first four sends. On the remaining patterns the dimension bound still applies. Hence the classical success is at most $U-w/2$.
 
-The code $(B,A,A,C)$ in slots 1–4 attains that bound. In slot 5 send $A$ if slot 1 survived and $B$ if it erased. Every two-survivor pattern except $\lbrace 2,3\rbrace $ gives two independent bits. The pair $\lbrace 2,3\rbrace $ gives only $A$, so its conditional success is $1/2$. Any three surviving carriers determine both bits, and any single survivor gives a balanced bit. The classical optimum is therefore $U-w/2$ for all $0\lt p\lt 1$.
+The code $(B,A,A,C)$ in slots 1–4 attains that bound. In slot 5 send $A$ if slot 1 survived and $B$ if it erased. Every two-survivor pattern except $\lbrace 2,3\rbrace$ gives two independent bits. The pair $\lbrace 2,3\rbrace$ gives only $A$, so its conditional success is $1/2$. Any three surviving carriers determine both bits, and any single survivor gives a balanced bit. The classical optimum is therefore $U-w/2$ for all $0\lt p\lt 1$.
 
 ## One-qubit advantage
 
@@ -18,7 +18,7 @@ $$
 
 In slot 5 send $B$ if slot 1 survived and $A$ if it erased. The four signals form a square on a great circle, equivalent to the four BB84 states up to a rotation. They sum to twice the identity as density operators, so the single-carrier POVM with effects $\rho_{xy}/2$ attains conditional success $1/2$ if only slot 4 survives.
 
-If two carriers survive and one of them is slot 4, the other reveals one of $A,B,C$. Conditioned on a value of $A$, the remaining two qubits are antipodal and hence exactly distinguishable. Conditioned on $B$ or $C$, their squared overlap is $1/2$, yielding Helstrom success $(1+1/\sqrt{2})/2$. The only deficient pairs are $\lbrace 2,4\rbrace $ and $\lbrace 3,4\rbrace $. Every pattern with at least three survivors has two independent classical bits. The resulting terminal success is
+If two carriers survive and one of them is slot 4, the other reveals one of $A,B,C$. Conditioned on a value of $A$, the remaining two qubits are antipodal and hence exactly distinguishable. Conditioned on $B$ or $C$, their squared overlap is $1/2$, yielding Helstrom success $(1+1/\sqrt{2})/2$. The only deficient pairs are $\lbrace 2,4\rbrace$ and $\lbrace 3,4\rbrace$. Every pattern with at least three survivors has two independent classical bits. The resulting terminal success is
 
 $$
 P_{\mathrm{square}}=U-\big(1-1/\sqrt{2}\big)w.
@@ -30,7 +30,7 @@ The tetrahedral state set used in Wilde's four-slot code is another option for t
 
 ## Optimality within this schedule
 
-Fix the four classical carrier rules above and vary the four message states in slot 4 over all qubit density operators, with Bloch vectors $\mathbf r_m$. The four pairs of survivors involving slot 4 impose the matchings $A,A,B,C$ on the messages. Each matching partitions them into two candidate pairs. For $j\in\lbrace A,B,C\rbrace $ let $t_j$ be the mean squared distance of the two Bloch-vector pairs in that matching. Then $t_j\le4$, and
+Fix the four classical carrier rules above and vary the four message states in slot 4 over all qubit density operators, with Bloch vectors $\mathbf r_m$. The four pairs of survivors involving slot 4 impose the matchings $A,A,B,C$ on the messages. Each matching partitions them into two candidate pairs. For $j\in\lbrace A,B,C\rbrace$ let $t_j$ be the mean squared distance of the two Bloch-vector pairs in that matching. Then $t_j\le4$, and
 
 $$
 2(t_A+t_B+t_C)
