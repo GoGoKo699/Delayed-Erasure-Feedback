@@ -10,7 +10,7 @@ Section numbers refer to the [selected educational anchor](anchor-bridge.md).
 
 What is the difference between the message label and the state sent through the channel?
 
-**Understanding target** — Distinguish the uniformly chosen classical input from the density operator that represents it in a $q$-dimensional carrier.
+**Understanding target** — Distinguish the uniformly chosen classical input from the density operator that represents it in a $`q`$-dimensional carrier.
 
 **Connection and dependencies** — Start with one preparation and one sent system. Multiple labels may have distinct states even when a single measurement cannot identify them perfectly.
 
@@ -30,7 +30,7 @@ What can Bob learn from a carrier that was erased?
 
 What does conditioning on a particular list of surviving slots do to the experiment?
 
-**Understanding target** — Assign probability $(1-p)^Kp^{n-K}$ to a specified pattern with $K$ survivors and explain why the prior on the message stays uniform.
+**Understanding target** — Assign probability $`(1-p)^Kp^{n-K}`$ to a specified pattern with $`K`$ survivors and explain why the prior on the message stays uniform.
 
 **Connection and dependencies** — M02 supplies the single-slot channel. Independent repetitions separate the weight of each pattern from its conditional decoding problem.
 
@@ -50,7 +50,7 @@ How does a receiver combine carrier outcomes into one guess?
 
 What does error-free discrimination require of a set of mixed states?
 
-**Understanding target** — Explain why a perfect decoder requires mutually orthogonal supports and why $D$ perfectly decoded messages in dimension $D$ force rank-one states.
+**Understanding target** — Explain why a perfect decoder requires mutually orthogonal supports and why $`D`$ perfectly decoded messages in dimension $`D`$ force rank-one states.
 
 **Connection and dependencies** — M04 supplies decision effects. Their certainty on a label's support and zero response on other supports yield the equality condition used in the converse.
 
@@ -70,17 +70,17 @@ What does a pure marginal reveal about correlations with the remaining systems?
 
 Which receiver outcomes can influence each forward transmission?
 
-**Understanding target** — For a slot $t$, identify the feedback that can already have arrived and the outcomes held only by Bob.
+**Understanding target** — For a slot $`t`$, identify the feedback that can already have arrived and the outcomes held only by Bob.
 
-**Connection and dependencies** — M02 supplies outcomes; M04 supplies receiver actions. The classical link makes past observations usable as encoder controls, subject to $i+d\le t$.
+**Connection and dependencies** — M02 supplies outcomes; M04 supplies receiver actions. The classical link makes past observations usable as encoder controls, subject to $`i+d\le t`$.
 
 **Sources** — Anchor §18.1. [Communication model](../science/model.md).
 
 ### M08 · The dimension bound
 
-What limits the chance of guessing $q^2$ messages in a pattern with $K$ survivors?
+What limits the chance of guessing $`q^2`$ messages in a pattern with $`K`$ survivors?
 
-**Understanding target** — Interpret the ceiling $\min(1,q^K/q^2)$ and recognize its cases at zero, one, and at least two survivors.
+**Understanding target** — Interpret the ceiling $`\min(1,q^K/q^2)`$ and recognize its cases at zero, one, and at least two survivors.
 
 **Connection and dependencies** — M03, M04, and M07 specify the pattern, decoder, and allowed controls. The [fixed-pattern research bound](https://arxiv.org/html/2610.00440v1#S4) supplies the extension to adaptive classical feedback.
 
@@ -90,7 +90,7 @@ What limits the chance of guessing $q^2$ messages in a pattern with $K$ survivor
 
 How can two nonorthogonal pure states still carry useful information?
 
-**Understanding target** — Relate the squared overlap $s$ to equal-prior success $(1+\sqrt{1-s})/2$.
+**Understanding target** — Relate the squared overlap $`s`$ to equal-prior success $`(1+\sqrt{1-s})/2`$.
 
 **Connection and dependencies** — M04 and M05 give the decision problem and the error-free endpoint. The Helstrom formula measures what imperfect states contribute when exactly two labels remain.
 
@@ -100,9 +100,9 @@ How can two nonorthogonal pure states still carry useful information?
 
 What does a nonzero linear functional reveal about a pair of field symbols?
 
-**Understanding target** — Count the $q$ messages in each level set of a functional and explain why independent coefficient directions recover the full pair.
+**Understanding target** — Count the $`q`$ messages in each level set of a functional and explain why independent coefficient directions recover the full pair.
 
-**Connection and dependencies** — M01 and M08 set the alphabet and the guessing ceiling. One functional uses all $q$ basis labels, and two independent equations use the full two-carrier dimension.
+**Connection and dependencies** — M01 and M08 set the alphabet and the guessing ceiling. One functional uses all $`q`$ basis labels, and two independent equations use the full two-carrier dimension.
 
 **Sources** — [Threshold construction](../science/threshold.md). [Bridge example](anchor-bridge.md).
 
@@ -120,7 +120,7 @@ How does a classical observation change which quantum measurement is useful?
 
 Under what condition does an encoder reach the average immediate-feedback value?
 
-**Understanding target** — Average the sector ceilings to get $\mathbb E[\min(1,q^K/q^2)]$ and infer that equality requires reaching each ceiling when $0\lt p\lt 1$.
+**Understanding target** — Average the sector ceilings to get $`\mathbb E[\min(1,q^K/q^2)]`$ and infer that equality requires reaching each ceiling when $`0\lt p\lt 1`$.
 
 **Connection and dependencies** — M03 and M08 supply positive pattern weights and individual bounds. M07 specifies the causal restriction on using the same encoder across them.
 
@@ -132,17 +132,17 @@ Under what condition does an encoder reach the average immediate-feedback value?
 
 How many initial transmissions can use no return message?
 
-**Understanding target** — Derive $L=\min(n,d)$ from the timing convention and identify which state is fixed before any feedback alters a transmission.
+**Understanding target** — Derive $`L=\min(n,d)`$ from the timing convention and identify which state is fixed before any feedback alters a transmission.
 
-**Connection and dependencies** — M07 defines availability. In the first $L$ slots, an arbitrary encoder supplies one source state for each label and must accommodate different survivor pairs drawn from that same state.
+**Connection and dependencies** — M07 defines availability. In the first $`L`$ slots, an arbitrary encoder supplies one source state for each label and must accommodate different survivor pairs drawn from that same state.
 
 **Sources** — Anchor §18.1. [Communication model](../science/model.md).
 
 ### M14 · The set of available directions
 
-Why are there $q+1$ distinct coefficient directions for two field symbols?
+Why are there $`q+1`$ distinct coefficient directions for two field symbols?
 
-**Understanding target** — Explain why scalar multiples represent the same information and count the directions represented by $(1,a)$ for $a\in \mathbb F_q$, together with $(0,1)$.
+**Understanding target** — Explain why scalar multiples represent the same information and count the directions represented by $`(1,a)`$ for $`a\in \mathbb F_q`$, together with $`(0,1)`$.
 
 **Connection and dependencies** — M10 identifies the role of independence. Grouping nonzero functionals by direction translates that condition into a finite supply of choices.
 
@@ -152,9 +152,9 @@ Why are there $q+1$ distinct coefficient directions for two field symbols?
 
 Which directions should the encoder avoid when every known slot erased?
 
-**Understanding target** — Explain why avoiding all pending directions protects against a possible unacknowledged success and why at most $d-1$ slots are pending.
+**Understanding target** — Explain why avoiding all pending directions protects against a possible unacknowledged success and why at most $`d-1`$ slots are pending.
 
-**Connection and dependencies** — M07 and M14 supply the timing and direction pool. Bounding the pending set makes a new choice possible when the effective delay is at most $q+1$.
+**Connection and dependencies** — M07 and M14 supply the timing and direction pool. Bounding the pending set makes a new choice possible when the effective delay is at most $`q+1`$.
 
 **Sources** — [Threshold construction](../science/threshold.md). [Bridge example](anchor-bridge.md).
 
@@ -212,7 +212,7 @@ What structure follows if every pair in the blind prefix is sufficient for error
 
 What does a complete product basis on two slots imply about the local states on either one?
 
-**Understanding target** — Derive the one-slot identity $\sum_m |v_i(m)\rangle\langle v_i(m)|=qI$ by tracing out the other slot, then obtain the off-diagonal squared-overlap sum $q-1$.
+**Understanding target** — Derive the one-slot identity $`\sum_m |v_i(m)\rangle\langle v_i(m)|=qI`$ by tracing out the other slot, then obtain the off-diagonal squared-overlap sum $`q-1`$.
 
 **Connection and dependencies** — M20 supplies complete pair bases. The one-site sum fixes how much overlap each message must have with all other labels at every slot.
 
@@ -220,11 +220,11 @@ What does a complete product basis on two slots imply about the local states on 
 
 ### M22 · The sharp delay converse
 
-Why can perfect pair decoding hold on at most $q+1$ blind slots?
+Why can perfect pair decoding hold on at most $`q+1`$ blind slots?
 
-**Understanding target** — Compare the required overlap $L(q-1)$ with the maximum $q^2-1$, using the fact that two distinct messages can overlap on at most one site.
+**Understanding target** — Compare the required overlap $`L(q-1)`$ with the maximum $`q^2-1`$, using the fact that two distinct messages can overlap on at most one site.
 
-**Connection and dependencies** — M20 and M21 give pair orthogonality and the local sums. Together with M17, the bound establishes the exact threshold for prime-power $q$.
+**Connection and dependencies** — M20 and M21 give pair orthogonality and the local sums. Together with M17, the bound establishes the exact threshold for prime-power $`q`$.
 
 **Sources** — [Threshold proof](../science/threshold.md).
 
@@ -232,7 +232,7 @@ Why can perfect pair decoding hold on at most $q+1$ blind slots?
 
 Why does reaching the frontier force an ordinary alphabet at every site?
 
-**Understanding target** — Show that each nonzero off-diagonal overlap must have squared magnitude one when $L=q+1$, yielding a classical array in which every pair of columns contains every ordered symbol pair once.
+**Understanding target** — Show that each nonzero off-diagonal overlap must have squared magnitude one when $`L=q+1`$, yielding a classical array in which every pair of columns contains every ordered symbol pair once.
 
 **Connection and dependencies** — M20–M22 force equality in the counting argument. The array also gives a column-selection protocol, so the geometry characterizes saturation at this boundary.
 
@@ -250,7 +250,7 @@ What features of a perfect pair basis survive under a small decoding error?
 
 ### M25 · A five-slot benchmark with only one usable acknowledgment
 
-Which feedback can the fifth transmission use at $d=4$, and what if that fifth slot erases?
+Which feedback can the fifth transmission use at $`d=4`$, and what if that fifth slot erases?
 
 **Understanding target** — Identify the first four slots as one fixed four-carrier code and use their conditional classical deficit when slot 5 erases.
 
@@ -272,9 +272,9 @@ How can an acknowledgment-dependent fifth send attain the classical upper bound?
 
 Why does the schedule favor a square of four qubit states on a great circle?
 
-**Understanding target** — Use antipodal pairs to recover the message exactly when $x$ survives. Use the squared overlap $1/2$ for pairs selected by $y$ or $x\oplus y$. Explain why the mean qubit state $I/2$ gives a four-outcome measurement that reaches the one-survivor ceiling.
+**Understanding target** — Use antipodal pairs to recover the message exactly when $`x`$ survives. Use the squared overlap $`1/2`$ for pairs selected by $`y`$ or $`x\oplus y`$. Explain why the mean qubit state $`I/2`$ gives a four-outcome measurement that reaches the one-survivor ceiling.
 
-**Connection and dependencies** — M08, M09, and M11 supply the ceiling, state discrimination, and classical selection of a candidate pair. Two possible survivor pairs carry information about $x$, so the geometry gives that bit more weight.
+**Connection and dependencies** — M08, M09, and M11 supply the ceiling, state discrimination, and classical selection of a candidate pair. Two possible survivor pairs carry information about $`x`$, so the geometry gives that bit more weight.
 
 **Sources** — Anchor §§5.3.1–5.3.2 and 6.2. [Five-slot example](../science/qubit-example.md).
 
@@ -282,9 +282,9 @@ Why does the schedule favor a square of four qubit states on a great circle?
 
 Why does the square code beat the exact classical optimum despite having more imperfect pairs?
 
-**Understanding target** — Use the pattern weight $w=p^3(1-p)^2$ to compare the square's total deficit $(1-1/\sqrt{2})w$ with the classical deficit $w/2$.
+**Understanding target** — Use the pattern weight $`w=p^3(1-p)^2`$ to compare the square's total deficit $`(1-1/\sqrt{2})w`$ with the classical deficit $`w/2`$.
 
-**Connection and dependencies** — M03 and M25–M27 supply the weights and conditional scores. The advantage holds for every $0\lt p\lt 1$ with five forward uses, one timely acknowledgment, and a receiver that holds the slot-4 qubit until it selects the measurement.
+**Connection and dependencies** — M03 and M25–M27 supply the weights and conditional scores. The advantage holds for every $`0\lt p\lt 1`$ with five forward uses, one timely acknowledgment, and a receiver that holds the slot-4 qubit until it selects the measurement.
 
 **Sources** — [Five-slot example](../science/qubit-example.md).
 
@@ -292,7 +292,7 @@ Why does the square code beat the exact classical optimum despite having more im
 
 What bounds the gain from changing the four qubit states while the classical sends stay fixed?
 
-**Understanding target** — Explain how the four relevant survivor pairs weight the three classical partitions in the ratio $2:1:1$. Use the sum of squared Bloch distances and the Helstrom formula to explain why a square optimizes this weighted discrimination task, including when mixed qubit states are allowed.
+**Understanding target** — Explain how the four relevant survivor pairs weight the three classical partitions in the ratio $`2:1:1`$. Use the sum of squared Bloch distances and the Helstrom formula to explain why a square optimizes this weighted discrimination task, including when mixed qubit states are allowed.
 
 **Connection and dependencies** — M09 and M27–M28 give the geometry and success objective. Optimizing the signal set under fixed classical send rules leaves open the optimization over sender architectures and feedback strategies.
 

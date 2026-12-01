@@ -1,16 +1,16 @@
 # Delayed Erasure Feedback
 
-How late can an acknowledgement arrive before it costs decoding accuracy? Alice sends one of $q^2$ classical messages over $n$ independent uses of a $q$-dimensional flagged quantum erasure channel, without shared entanglement. Feedback generated in slot $i$ is usable before slot $i+d$. Bob guesses at the end of the block.
+How late can an acknowledgement arrive before it costs decoding accuracy? Alice sends one of $`q^2`$ classical messages over $`n`$ independent uses of a $`q`$-dimensional flagged quantum erasure channel, without shared entanglement. Feedback generated in slot $`i`$ is usable before slot $`i+d`$. Bob guesses at the end of the block.
 
-For prime-power $q$, one-bit acknowledgements attain the instantaneous-feedback benchmark exactly when $\min(n,d)\le q+1$. Alice sends linear combinations of two symbols, avoiding the directions of unacknowledged transmissions until the first confirmed success. Above the threshold, even arbitrary quantum encoders and receiver feedback instruments lose success probability. At the frontier, saturation for arbitrary $q$ is equivalent to existence of an affine plane of order $q$.
+For prime-power $`q`$, one-bit acknowledgements attain the instantaneous-feedback benchmark exactly when $`\min(n,d)\le q+1`$. Alice sends linear combinations of two symbols, avoiding the directions of unacknowledged transmissions until the first confirmed success. Above the threshold, even arbitrary quantum encoders and receiver feedback instruments lose success probability. At the frontier, saturation for arbitrary $`q`$ is equivalent to existence of an affine plane of order $`q`$.
 
-With five qubit slots and delay four, a single square-encoded qubit and one delayed acknowledgement strictly improve on the optimal classical protocol. For erasure probability $p=1/2$:
+With five qubit slots and delay four, a single square-encoded qubit and one delayed acknowledgement strictly improve on the optimal classical protocol. For erasure probability $`p=1/2`$:
 
 | Protocol | Average success |
 | --- | ---: |
-| Instantaneous feedback benchmark | $115/128$ |
-| Optimal delayed classical code | $113/128$ |
-| Delayed square-state code | $(111+2\sqrt{2})/128$ |
+| Instantaneous feedback benchmark | $`115/128`$ |
+| Optimal delayed classical code | $`113/128`$ |
+| Delayed square-state code | $`(111+2\sqrt{2})/128`$ |
 
 The square code is optimal within its fixed schedule of classical sends. The precise optimum over all quantum protocols is open.
 
