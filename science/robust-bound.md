@@ -18,7 +18,17 @@ $$
 D(\bar\rho_{ij}\Vert I/q^2)+\mathbb E_m S(\rho^m_{ij})\le f .
 $$
 
-By quantum Pinsker, $\Vert \bar\rho_{ij}-I/q^2\Vert_1\le u$, and reductions give $\Vert \bar\rho_i-I/q\Vert_1\le u$. Weak monotonicity, $S(ij)+S(ik)\ge S(j)+S(k)$, bounds each average single-site entropy by $2f$. Consequently $\mathbb E_m I(i:j)_{\rho^m}\le4f$. Pinsker and Jensen then bound $\mathbb E_m\Vert \rho^m_{ij}-\rho^m_i\otimes\rho^m_j\Vert_1$ by $2u$.
+By quantum Pinsker, $\Vert \bar\rho_{ij}-I/q^2\Vert_1\le u$, and reductions give $\Vert \bar\rho_i-I/q\Vert_1\le u$. Weak monotonicity, $S(ij)+S(ik)\ge S(j)+S(k)$, bounds each average single-site entropy by $2f$. Consequently the mean mutual information satisfies
+
+$$
+\mathbb E_m I(i:j)_{\rho^m}\le4f.
+$$
+
+Pinsker and Jensen then give
+
+$$
+\mathbb E_m\Vert\rho^m_{ij}-\rho^m_i\otimes\rho^m_j\Vert_1\le2u.
+$$
 
 ## A dimension bound for centered features
 
