@@ -1,8 +1,15 @@
 # Delayed Erasure Feedback
 
-How late can an acknowledgement arrive before it costs decoding accuracy? Alice sends one of $q^2$ classical messages over $n$ independent uses of a $q$-dimensional flagged quantum erasure channel, without shared entanglement. Feedback generated in slot $i$ is usable before slot $i+d$. Bob guesses at the end of the block.
+How late can an acknowledgement arrive before it costs decoding accuracy? Alice sends a payload of two or three symbols over $n$ independent uses of a $q$-dimensional flagged quantum erasure channel, without shared entanglement. Feedback generated in slot $i$ is usable before slot $i+d$. Bob guesses at the end of the block.
 
-For prime-power $q$, one-bit acknowledgements attain the instantaneous-feedback benchmark exactly when $\min(n,d)\le q+1$. Alice sends linear combinations of two symbols, avoiding the directions of unacknowledged transmissions until the first confirmed success. Above the threshold, even arbitrary quantum encoders and receiver feedback instruments lose success probability. At the frontier, saturation for arbitrary $q$ is equivalent to existence of an affine plane of order $q$.
+For prime-power $q$, one-bit acknowledgements attain the instantaneous-feedback benchmark in the following regimes.
+
+| Payload | Exact saturation regimes |
+| --- | --- |
+| Two symbols | $\min(n,d)\le q+1$ |
+| Three symbols | $\min(n,d)\le q+1$, or even $q$ with $n=q+2\le d$ |
+
+Alice sends linear combinations of the payload, choosing directions based on outstanding transmissions and confirmed successes. Outside these regimes, even arbitrary quantum encoders and receiver feedback instruments lose success probability. At delay $q+2$ in even order, a blind block of $q+2$ slots reaches its benchmark. A block one slot longer misses its own benchmark because the first confirmed symbol leaves too many possible pairs of survivors to serve with a single new carrier.
 
 With five qubit slots and delay four, a single square-encoded qubit and one delayed acknowledgement strictly improve on the optimal classical protocol. For erasure probability $p=1/2$:
 
@@ -16,7 +23,7 @@ The square code is optimal within its fixed schedule of classical sends. The pre
 
 ## Read and reproduce
 
-- Start with the [scientific account](science/README.md), including the [latency theorem](science/threshold.md), [robust gap](science/robust-bound.md), and [five-slot witness](science/qubit-example.md).
+- Start with the [scientific account](science/README.md), including the [two-symbol threshold](science/threshold.md), [three-symbol threshold](science/three-symbol-threshold.md), [explicit two-symbol gap](science/robust-bound.md), and [five-slot witness](science/qubit-example.md).
 - Use the [learning route](learning/README.md) for the textbook bridge and the 30 milestones.
 - See the [related work](references/RELATED_WORK.md) for attribution and [verification](verification/README.md) for the scope of the finite checks. The [LLM reading guide](llms.txt) maps questions to the relevant proof.
 

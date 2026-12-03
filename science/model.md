@@ -8,14 +8,14 @@ Initially Alice and Bob share no entanglement. Shared randomness can be fixed wh
 
 For a fixed survivor set $S$, write $K=|S|$. Even if arbitrary classical feedback arrives immediately between sends, Wilde's dimension converse bounds conditional success by $\min(1,q^K/M)$. The erasure pattern is exogenous, so conditioning on it leaves the uniform prior intact. A delayed protocol can also be run with immediate feedback by waiting to use each backward message. Accordingly, every delayed protocol has the same upper bound, pattern by pattern. Since all patterns have positive probability, an exact match to its average requires an exact match on every pattern.
 
-For $M=q^2$ write
+For $M=q^k$ write
 
 $$
-U_{q,n}(p) = \mathbb{E}\big[\min(1,q^K/q^2)\big],
+U_k = \mathbb{E}\big[\min(1,q^{K-k})\big],
 \qquad K\sim\mathrm{Binomial}(n,1-p).
 $$
 
-If $n\ge 1$, an equivalent expression is
+The [two-symbol results](threshold.md) use $U_{q,n}(p)$ for $U_2$. If $n\ge 1$, an equivalent expression for $U_2$ is
 
 $$
 U_{q,n}(p)=1-(1-q^{-2})p^n-(1-q^{-1})n(1-p)p^{n-1}.
