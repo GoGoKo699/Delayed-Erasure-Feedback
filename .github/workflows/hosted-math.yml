@@ -19,7 +19,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     env:
-      CAPTURE_REVISION: 'd459579442722dc58473d5b0a19ae37ba1973e95'
+      CAPTURE_REVISION: '5547299054fb31d75142cdcac2d187274d4ae18c'
       PROBE_PAGE: 'science/three-symbol-threshold.md'
     steps:
       - name: Check out validation code and its source history
