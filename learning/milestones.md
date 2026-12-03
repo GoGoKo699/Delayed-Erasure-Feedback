@@ -236,7 +236,9 @@ Why does reaching the frontier force an ordinary alphabet at every site?
 
 **Connection and dependencies** — M20–M22 force equality in the counting argument. The array also gives a column-selection protocol, so the geometry characterizes saturation at this boundary.
 
-**Sources** — [Frontier characterization](../science/threshold.md).
+**Transfer to three symbols** — Use the one-slot and two-slot resolutions obtained from a triple basis. Fix one site and count overlaps involving that site to derive the strength-three orthogonal array at length $q+2$.
+
+**Sources** — [Two-symbol frontier](../science/threshold.md). [Three-symbol frontier](../science/three-symbol-threshold.md#constraints-from-the-blind-prefix).
 
 ### M24 · From exact obstruction to quantitative loss
 
@@ -304,6 +306,6 @@ How do the coding construction, converse, and example fit into one account of de
 
 **Understanding target** — Explain when the immediate-feedback benchmark is attainable, why the prefix rules it out beyond the threshold, and how a delayed quantum code can still improve on classical coding.
 
-**Connection and dependencies** — M17–M24 give saturation and its limits. M25–M29 show how nonorthogonal signals help in a concrete regime above the threshold. Explain the difference between the exact classical value, the optimal square signal set for its schedule, and the unknown optimum over all quantum strategies.
+**Connection and dependencies** — M17–M24 give saturation and its limits. M25–M29 show how nonorthogonal signals help in a concrete regime above the threshold. For three symbols, use M23 to explain the even-order exception and why fixing the first delivered symbol in a longer block brings back the two-symbol obstruction.
 
-**Sources** — [Scientific account](../science/README.md). [Threshold proof](../science/threshold.md). [Robust bound](../science/robust-bound.md). [Five-slot example](../science/qubit-example.md).
+**Sources** — [Scientific account](../science/README.md). [Three-symbol frontier](../science/three-symbol-threshold.md). [Robust bound](../science/robust-bound.md). [Five-slot example](../science/qubit-example.md).

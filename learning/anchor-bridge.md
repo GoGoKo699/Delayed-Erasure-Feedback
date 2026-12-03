@@ -15,7 +15,7 @@ The educational anchor is Sumeet Khatri, Ludovico Lami, and Mark M. Wilde, *Prin
 
 The project uses $q$ for the dimension of a forward carrier, $n$ for the fixed number of uses, $p$ for the erasure probability, and $d$ for the return delay. An acknowledgment originating in slot $i$ can first affect transmission $i+d$. For $d=1$ the acknowledgment arrives between consecutive transmissions. The receiver knows each flag as it arrives and may retain surviving states for a terminal measurement. The comparison permits arbitrary causal classical feedback and local quantum memories and assumes no initial shared entanglement.
 
-Let $S$ be the set of surviving slots and $K=|S|$. Among $q^2$ equally likely messages, the per-pattern success ceiling is $\min(1,q^K/q^2)$. The formal proof uses Wilde's finite-blocklength dimension bound, a [research dependency](https://arxiv.org/html/2610.00440v1#S4). Average the ceiling over the erasure patterns to obtain the immediate-feedback benchmark. The delayed problem asks whether one causal encoder can reach that ceiling on every pattern.
+Let $S$ be the set of surviving slots and $K=|S|$. Among $q^k$ equally likely messages, the per-pattern success ceiling is $\min(1,q^{K-k})$. The formal proof uses Wilde's finite-blocklength dimension bound, a [research dependency](https://arxiv.org/html/2610.00440v1#S4). Average the ceiling over the erasure patterns to obtain the immediate-feedback benchmark. The delayed problem asks whether one causal encoder can reach that ceiling on every pattern.
 
 ## Four qubit slots with a three-slot delay
 
@@ -29,5 +29,6 @@ For survivor set $\lbrace 2,4\rbrace$, Bob receives $y,x$ and recovers both bits
 2. [Threshold and equality proof](../science/threshold.md). Pending acknowledgments determine which finite-field directions can be reused. The converse turns simultaneous perfect pair decoding into a bound on overlaps across the blind prefix.
 3. [Five-slot qubit example](../science/qubit-example.md). Four slots occur before any acknowledgment can affect a send. The fifth uses the first acknowledgment. A square of pure qubit states in slot 4 gives perfect discrimination when the surviving classical bit is $x$ and Helstrom success $(1+1/\sqrt{2})/2$ when it is $y$ or $x\oplus y$. The square optimizes the fourth carrier within this schedule.
 4. [Quantitative bound](../science/robust-bound.md). Entropy and frame bounds turn the exact obstruction into a positive loss estimate above the threshold.
+5. [Three-symbol frontier](../science/three-symbol-threshold.md). Repeat the dimension argument with three survivors. For qubits, $x,y,z,x\oplus y\oplus z$ attain the blind four-slot benchmark. If those slots are followed by a send with the first acknowledgment available, condition on the first delivered bit. The other three blind columns already use all two-bit directions, so no fifth slot can be perfectly paired with each of those columns.
 
 Continue with the [milestone map](milestones.md) for the dependency order or the [science index](../science/README.md) for the proofs.

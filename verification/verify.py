@@ -2,6 +2,7 @@
 
 from collections import Counter
 from fractions import Fraction
+from functools import lru_cache
 from itertools import combinations, combinations_with_replacement, product
 from math import comb
 
@@ -237,6 +238,97 @@ def verify_online_protocol():
     print(f"Online protocol: {tested} field, blocklength, delay and erasure-pattern checks")
 
 
+@lru_cache(maxsize=None)
+def linear_span(forms, q):
+    span = {(0, 0, 0)}
+    for form in forms:
+        span = {
+            tuple(field_add(x, field_multiply(c, y, q), q) for x, y in zip(vector, form))
+            for vector in span
+            for c in range(q)
+        }
+    return frozenset(span)
+
+
+def three_symbol_schedule(original, choices, mask, length, delay, q):
+    sent = []
+    confirmed = []
+    for slot in range(length):
+        acknowledged = slot - delay
+        if acknowledged >= 0 and mask & (1 << acknowledged):
+            confirmed.append(sent[acknowledged])
+
+        pending = sent[max(0, acknowledged + 1):]
+        if not confirmed:
+            form = next(candidate for candidate in original if candidate not in pending)
+        elif len(confirmed) == 1:
+            span = linear_span(tuple(confirmed), q)
+            forbidden = span.union(*(linear_span((confirmed[0], old), q) for old in pending))
+            form = next(candidate for candidate in choices if candidate not in forbidden)
+        elif len(confirmed) == 2:
+            span = linear_span(tuple(confirmed), q)
+            form = next(candidate for candidate in choices if candidate not in span)
+        else:
+            form = original[0]
+        sent.append(form)
+    return sent
+
+
+def verify_three_symbol_protocol():
+    tested = 0
+    for q in (2, 3, 4, 5, 7):
+        original = tuple((1, t, field_multiply(t, t, q)) for t in range(q)) + ((0, 0, 1),)
+        hyperoval = original + ((0, 1, 0),)
+        choices = tuple(product(range(q), repeat=3))
+        for length in range(1, 9):
+            for delay in range(1, 9):
+                blind_hyperoval = q % 2 == 0 and length == q + 2 and length <= delay
+                if min(length, delay) > q + 1 and not blind_hyperoval:
+                    continue
+
+                causal_choices = {}
+                for mask in range(1 << length):
+                    if blind_hyperoval:
+                        schedule = hyperoval
+                    else:
+                        schedule = three_symbol_schedule(original, choices, mask, length, delay, q)
+
+                    received = []
+                    for slot, form in enumerate(schedule):
+                        available = mask & ((1 << max(0, slot - delay + 1)) - 1)
+                        key = slot, available
+                        assert causal_choices.setdefault(key, form) == form
+                        if mask & (1 << slot) and len(received) < 3:
+                            assert form not in linear_span(tuple(received), q)
+                            received.append(form)
+                    assert len(received) == min(3, mask.bit_count())
+                    tested += 1
+
+    print(f"Three-symbol protocol: {tested} causal finite-field and erasure-pattern checks")
+
+
+def verify_small_frontiers():
+    # Fixing the first bit of a binary parity code leaves the three
+    # affine-plane directions on the remaining two bits.
+    messages = tuple(product(range(2), repeat=2))
+    directions = tuple(tuple(bit(*word) for word in messages) for bit in SYMBOLS.values())
+    assert all(
+        any(len(set(zip(candidate, old))) < len(messages) for old in directions)
+        for candidate in product(range(2), repeat=len(messages))
+    )
+
+    # The four extended Reed–Solomon directions over F3 cannot be extended
+    # by a fifth linear form with all triples independent.
+    ternary = ((1, 0, 0), (1, 1, 1), (1, 2, 1), (0, 0, 1))
+    assert all(
+        any(candidate in linear_span(pair, 3) for pair in combinations(ternary, 2))
+        for candidate in product(range(3), repeat=3)
+    )
+    print("Small frontiers: binary sliced-column obstruction and ternary linear nonextension")
+
+
 if __name__ == "__main__":
     verify_five_slot_examples()
     verify_online_protocol()
+    verify_three_symbol_protocol()
+    verify_small_frontiers()

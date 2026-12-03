@@ -6,7 +6,8 @@
 
 - [Overview](science/README.md): what changes with feedback delay.
 - [Model and benchmark](science/model.md): terminal average success, fixed survivor sets and delay convention.
-- [Exact threshold](science/threshold.md): finite-field scheduler, reduction to blind-prefix marginal discrimination, overlap proof, and affine-plane equality.
+- [Two-symbol threshold](science/threshold.md): finite-field scheduler, reduction to blind-prefix marginal discrimination, overlap proof, and affine-plane equality.
+- [Three-symbol threshold](science/three-symbol-threshold.md): quotient scheduler, hyperoval parity, first-acknowledgment obstruction, and finite-dimensional positive gap.
 - [Quantitative bound](science/robust-bound.md): explicit loss above the blind-prefix threshold.
 - [Five-slot qubit example](science/qubit-example.md): exact classical comparator, demonstrable quantum advantage, and fixed-schedule square-state optimum.
 - [Related work](references/RELATED_WORK.md): inherited benchmarks, partial overlap with existing coding theory, and exact scope of this work.
@@ -17,4 +18,4 @@
 - [Verification](verification/README.md): native commands, exact checks and their coverage.
 - [Bibliography](references/references.bib): primary sources.
 
-The threshold is exact for two symbols over a prime-power alphabet. The quantum bound above it allows arbitrary quantum encoders, receiver instruments, and classical backward messages obeying the same delay. In the five-slot example the square code is a lower bound on unrestricted quantum performance, and an exact optimum only for its fixed classical schedule.
+The two- and three-symbol thresholds are exact over prime-power alphabets. The converse allows arbitrary quantum encoders, receiver instruments, and classical backward messages obeying the same delay. In the five-slot two-symbol example the square code is a lower bound on unrestricted quantum performance, and an exact optimum for its fixed classical schedule.
